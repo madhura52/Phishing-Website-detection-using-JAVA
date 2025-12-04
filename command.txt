@@ -1,0 +1,5 @@
+>cd "C:\Users\user\Downloads\PHISHING WEBSITE DETECTION"
+
+javac -cp "lib\*" -d bin src\com\phishing\detection\*.java
+
+java --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.util=ALL-UNNAMED --add-opens java.base/java.lang.reflect=ALL-UNNAMED -cp "bin;lib\*" com.phishing.detection.PhishingDetectorGUI
